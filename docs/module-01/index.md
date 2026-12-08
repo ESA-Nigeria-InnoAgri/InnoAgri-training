@@ -20,7 +20,6 @@ By the end of the week, participants should be able to:
 - explain the basic principles of Earth Observation and distinguish between optical, radar, thermal and LiDAR observations;
 - describe key advantages and limitations of satellite, UAV and complementary data sources for agricultural monitoring;
 - recognise a range of EO-based agricultural monitoring applications;
-- understand how recent developments such as cloud computing and AI are changing the way EO data can be used;
 - identify relevant existing agricultural monitoring systems, datasets and capabilities within their own institutions;
 - retrieve and manipulate basic geospatial datasets as part of an initial practical capacity assessment;
 - identify priority information needs and user groups for the CSIS; and
@@ -48,28 +47,23 @@ The week will cover the following broad themes:
     - Field-scale monitoring and precision agriculture
     - Examples of operational agricultural information systems
 
-3. **Recent developments in EO**
-    - Cloud-based EO processing
-    - Artificial Intelligence and Machine Learning
-    - New opportunities for scalable and operational agricultural monitoring
-
-4. **Existing systems and institutional assets**
+3. **Existing systems and institutional assets**
     - Examples of Climate-Smart Information Systems and related operational platforms
     - Existing NASRDA agricultural monitoring activities
     - Existing institutional datasets and services
     - Discussion of strengths, gaps and opportunities for reuse
 
-5. **CSIS prototypes and expectations**
+4. **CSIS prototypes and expectations**
     - Overview of proposed CSIS services
     - State-of-the-art approaches and basic requirements
     - Discussion of realistic expectations and implementation priorities
 
-6. **Data and capacity assessment**
+5. **Data and capacity assessment**
     - Inventory of available EO, meteorological, survey and in-situ datasets
     - Initial practical geospatial assignment
     - Identification of current technical capacities and gaps
 
-7. **CSIS needs assessment and ideation**
+6. **CSIS needs assessment and ideation**
     - Target users
     - Priority decisions and information needs
     - Thematic scope
@@ -99,39 +93,35 @@ All participants are requested to:
 | **Monday 16 November**<br>*Welcome and EO foundations* | 09:00–10:30 | Welcome remarks by NASRDA, EU Delegation, participating ministries and trainers | |
 | | 10:30–11:00 | Coffee break | |
 | | 11:00–11:40 | Lecture on project objectives, training program and Week 1 goals | [Slides](../module-01/resources/lectures/1_project_intro.pdf) |
-| | 11:40–13:00 | Participant survey: Assess experience, expectations, current knowledge and interests | *Anonymized output will be shared here* |
+| | 11:40–13:00 | Participant survey: Assess experience, expectations, current knowledge and interests | [Anonimized results](../module-01/resources/lectures/2_Participant_Baseline_Survey_Report_anonimized.pdf) |
 | | 13:00–13:45 | Lunch break | |
 | | 13:45–15:00 | Lecture on EO principles, and main applictions in agriculture | [Slides](../module-01/resources/lectures/3_Introduction_EO_for_agriculture.pdf) |
 | | 15:00–16:00 | Introduction to the ideation canvas exercise | |
 | | | | |
-| **Tuesday 17 November**<br>*Nigerian needs and existing capabilities* | 09:00–10:00 | Ministry presentations: Mandates, agricultural decisions, data holdings and information gaps | *Presentations will be shared here* |
-| | 10:00–10:30 | Continued lecture on EO principles and applications in agriculture + quiz | |
+| **Tuesday 17 November**<br>*Nigerian needs and existing capabilities* | 09:00–10:30 | Stakeholder presentations: Mandates, agricultural decisions, data holdings and information gaps | [Link to individual presentations](#4-stakeholder-presentations-mandates-agricultural-decisions-data-holdings-and-information-gaps) |
 | | 10:30–11:00 | Coffee break | |
 | | 11:00–12:00 | Ideation canvas exercise | |
 | | 12:00–13:00 | Lecture: InnoAgri IoT sensors & NigeriaSat data | [Slides NigeriaSat1](../module-01/resources/lectures/5_NigeriaSat1_Image_Cleaning.pdf) |
 | | 13:00–13:45 | Lunch break | |
-| | 13:45–15:00 | Lecture on NASRDA's monitoring capabilities and data assets | *Presentations will be shared here* |
+| | 13:45–15:00 | Lecture on NASRDA's monitoring capabilities and data assets | [NASRDA presentation](../module-01/resources/lectures/6_NASRDA_Presentation) |
 | | 15:00–16:00 | Ideation canvas exercise | |
 | | | | |
 | **Wednesday 18 November**<br>*Business ideation exercise* | 09:00–10:30 | Continued presentations from represented Ministries and agencies  | |
 | | 10:30–11:00 | Coffee break | |
 | | 11:00–13:00 | Ideation canvas exercise | | 
 | | 13:00–13:45 | Lunch break | |
-| | 13:45–14:30 | Presentation on a concrete agriculture solution | *Presentation will be shared here* |
-| | 14–30-15:00 | Existing data inventory | [Data inventory template](../module-01/resources/lectures/8_Data_inventory.pptx) |
+| | 13:45-15:00 | Existing data inventory | [Data inventory template](../module-01/resources/lectures/8_Data_inventory.pptx) |
 | | 14:30–16:00 | Ideation canvas exercise  | |
 | | | | |
-| **Thursday 19 November**<br>*EO data to information* | 09:00–10:30 | Lecture: From raw EO observations to information | [Slides](../module-01/resources/lectures/9_Data_to_information.pdf) |
+| **Thursday 19 November**<br>*EO data to information, hands-on* | 09:00–10:30 | Demonstration: Introduction to QGIS | |
 | | 10:30–11:00 | Coffee break | |
-| | 11:00–11:30 | Demonstration: Introduction to QGIS and Jupyter Notebooks | |
-| | 11:30–13:00 | Practical assignment: Visualization of EO data | [Instructions and guidelines](../module-01/resources/lectures/10_InnoAgri_QGIS_Exercise.pdf) |
+| | 11:00–13:00 | Practical assignment: Visualization of EO data | [Instructions and guidelines](../module-01/resources/lectures/10_InnoAgri_QGIS_Exercise.pdf) |
 | | 13:00–13:45 | Lunch break | |
-| | 15:30–16:00 | Validate your business idea | [Link to validation template](https://docs.google.com/presentation/d/1ETkC3-aXxMxV8ojx4Ss_Zc5wi7HiRbG6pBw-LUhP2mI/edit?slide=id.g32cd06883c2_0_294#slide=id.g32cd06883c2_0_294) |
+| | 13:45–16:00 | Validate your business idea | [Link to validation template](https://docs.google.com/presentation/d/1ETkC3-aXxMxV8ojx4Ss_Zc5wi7HiRbG6pBw-LUhP2mI/edit?slide=id.g32cd06883c2_0_294#slide=id.g32cd06883c2_0_294) |
 | | Take-home | How to create an attractive pitch? | [Slides](../module-01/resources/lectures/12_Pitching and branding-RAMANI.pdf)|
 | | | | |
-| **Friday 20 November**<br>*Evaluation and closing* | 09:00–10:00 | Ideation canvas pitches | |
-| | 10:00–10:30 | Conclusion on CSIS priorities | |
-| | 10:30–11:30 | Participant survey: Course feedback | [Link to survey](https://form.menti.com/s/alczx9fqzabw) |
+| **Friday 20 November**<br>*Evaluation and closing* | 09:00–10:30 | Ideation canvas pitches | [Link to group presentations](#10-group-presentations-on-csis-prototypes)|
+| | 10:30–11:30 | Participant survey: Course feedback | [Anonimized survey results](../module-01/resources/lectures/13_Course_Evaluation_Report.pdf) |
 | | 11:30–12:30 | Closing ceremony | |
 
 
@@ -151,7 +141,7 @@ Assignments need to be submitted by email to the course facilitators:
 - Individual assignment on self-reflection by **November 27th, 2026**.
 - Group assignments on data inventory by **December 7th, 2026**.
 
---> More detailed instructions can be found [HERE](../module-01/resources/lectures/13_InnoAgri_week1_final_assignment.pdf).
+--> More detailed instructions can be found [HERE](../module-01/resources/lectures/14_InnoAgri_week1_final_assignment.pdf).
 
 
 ## Evaluation and feedback
@@ -164,6 +154,41 @@ Participants will be invited to provide feedback on the module, including:
 - practical exercise difficulty;
 - teaching effectiveness; and
 - suggestions for future modules.
+
+[Link to survey results](../module-01/resources/lectures/13_Course_Evaluation_Report.pdf)
+
+
+## Overview of materials
+
+#### [1. Lecture on project and course objectives](../module-01/resources/lectures/1_project_intro.pdf)<br>
+#### [2. Anonimized participant survey results](../module-01/resources/lectures/2_Participant_Baseline_Survey_Report_anonimized.pdf)<br>
+#### [3. Lecture on EO principles, and main applictions in agriculture](../module-01/resources/lectures/3_Introduction_EO_for_agriculture.pdf)<br>
+#### 4. Stakeholder presentations: Mandates, agricultural decisions, data holdings and information gaps<br>
+- [Federal Ministry of Agriculture and Food Security](../module-01/resources/lectures/4_FMAFS_Presentation.pdf)<br>
+- [Federal Ministry of Livestock Development](../module-01/resources/lectures/4_FMLD_Presentation.pdf)<br>
+- [Federal Ministry of Water Resources Monitoring](../module-01/resources/lectures/4_FMWRS_Presentation.pdf)<br>
+- [Nigerian Agricultural Insurance Corporation](../module-01/resources/lectures/4_NAIC_Presentation.pdf)<br>
+- [National Agricultural Land Development Authority](../module-01/resources/lectures/4_NALDA_Presentation.pdf)<br>
+- [Nigeria Hydrological Services Agency](../module-01/resources/lectures/4_NIHSA_Presentation.pdf)<br>
+- [Nigerian Meteorological Agency](../module-01/resources/lectures/4_NIMET_Presentation.pdf)<br>
+- [Nigeria Integrated Water Resources Management Commission](../module-01/resources/lectures/4_NIWRMC_Presentation.pdf)<br>
+#### [5. Presentation on NigeriaSat1](../module-01/resources/lectures/5_NigeriaSat1_Image_Cleaning.pdf)
+#### [6. Lecture on NASRDA's monitoring capabilities and data assets](../module-01/resources/lectures/6_NASRDA_Presentation.pdf)<br>
+#### [7. Compile an existing data inventory](../module-01/resources/lectures/8_Data_inventory.pptx)<br>
+#### [8. Instructions and guidelines on practical QGIS assignment](../module-01/resources/lectures/10_InnoAgri_QGIS_Exercise.pdf) |<br>
+#### [9. Creating an attractive business pitch](../module-01/resources/lectures/12_Pitching and branding-RAMANI.pdf)<br>
+#### 10. Group presentations on CSIS prototypes<br>
+- [Group 1](../module-01/resources/lectures/15_Group_1.pdf)<br>
+- [Group 2](../module-01/resources/lectures/15_Group_2.pdf)<br>
+- [Group 3](../module-01/resources/lectures/15_Group_3.pdf)<br>
+- [Group 4](../module-01/resources/lectures/15_Group_4.pdf)<br>
+- [Group 5](../module-01/resources/lectures/15_Group_5.pdf)<br>
+- [Group 6](../module-01/resources/lectures/15_Group_6.pdf)<br>
+- [Group 7](../module-01/resources/lectures/15_Group_7.pdf)<br>
+- [Group 8](../module-01/resources/lectures/15_Group_8.pdf)<br>
+- [Group 9](../module-01/resources/lectures/15_Group_9.pdf)<br>
+#### [11. Results of final course evaluation](../module-01/resources/lectures/13_Course_Evaluation_Report.pdf)<br>
+
 
 
 ## Contact and support
