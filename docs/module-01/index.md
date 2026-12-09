@@ -93,9 +93,9 @@ All participants are requested to:
 | **Monday 16 November**<br>*Welcome and EO foundations* | 09:00–10:30 | Welcome remarks by NASRDA, EU Delegation, participating ministries and trainers | |
 | | 10:30–11:00 | Coffee break | |
 | | 11:00–11:40 | Lecture on project objectives, training program and Week 1 goals | [Slides](../module-01/resources/lectures/1_project_intro.pdf) |
-| | 11:40–13:00 | Participant survey: Assess experience, expectations, current knowledge and interests | [Anonimized results](../module-01/resources/lectures/2_Participant_Baseline_Survey_Report_anonimized.pdf) |
+| | 11:40–13:00 | Participant survey: Assess experience, expectations, current knowledge and interests | [Anonymised results](../module-01/resources/lectures/2_Participant_Baseline_Survey_Report_anonimized.pdf) |
 | | 13:00–13:45 | Lunch break | |
-| | 13:45–15:00 | Lecture on EO principles, and main applictions in agriculture | [Slides](../module-01/resources/lectures/3_Introduction_EO_for_agriculture.pdf) |
+| | 13:45–15:00 | Lecture on EO principles, and main applications in agriculture | [Slides](../module-01/resources/lectures/3_Introduction_EO_for_agriculture.pdf) |
 | | 15:00–16:00 | Introduction to the ideation canvas exercise | |
 | | | | |
 | **Tuesday 17 November**<br>*Nigerian needs and existing capabilities* | 09:00–10:30 | Stakeholder presentations: Mandates, agricultural decisions, data holdings and information gaps | [Link to individual presentations](#4-stakeholder-presentations-mandates-agricultural-decisions-data-holdings-and-information-gaps) |
@@ -103,7 +103,7 @@ All participants are requested to:
 | | 11:00–12:00 | Ideation canvas exercise | |
 | | 12:00–13:00 | Lecture: InnoAgri IoT sensors & NigeriaSat data | [Slides NigeriaSat1](../module-01/resources/lectures/5_NigeriaSat1_Image_Cleaning.pdf) |
 | | 13:00–13:45 | Lunch break | |
-| | 13:45–15:00 | Lecture on NASRDA's monitoring capabilities and data assets | [NASRDA presentation](../module-01/resources/lectures/6_NASRDA_Presentation) |
+| | 13:45–15:00 | Lecture on NASRDA's monitoring capabilities and data assets | [NASRDA presentation](../module-01/resources/lectures/6_NASRDA_Presentation.pdf) |
 | | 15:00–16:00 | Ideation canvas exercise | |
 | | | | |
 | **Wednesday 18 November**<br>*Business ideation exercise* | 09:00–10:30 | Continued presentations from represented Ministries and agencies  | |
@@ -111,7 +111,7 @@ All participants are requested to:
 | | 11:00–13:00 | Ideation canvas exercise | | 
 | | 13:00–13:45 | Lunch break | |
 | | 13:45-15:00 | Existing data inventory | [Data inventory template](../module-01/resources/lectures/8_Data_inventory.pptx) |
-| | 14:30–16:00 | Ideation canvas exercise  | |
+| | 15:00–16:00 | Ideation canvas exercise  | |
 | | | | |
 | **Thursday 19 November**<br>*EO data to information, hands-on* | 09:00–10:30 | Demonstration: Introduction to QGIS | |
 | | 10:30–11:00 | Coffee break | |
@@ -121,7 +121,7 @@ All participants are requested to:
 | | Take-home | How to create an attractive pitch? | [Slides](../module-01/resources/lectures/12_Pitching and branding-RAMANI.pdf)|
 | | | | |
 | **Friday 20 November**<br>*Evaluation and closing* | 09:00–10:30 | Ideation canvas pitches | [Link to group presentations](#10-group-presentations-on-csis-prototypes)|
-| | 10:30–11:30 | Participant survey: Course feedback | [Anonimized survey results](../module-01/resources/lectures/13_Course_Evaluation_Report.pdf) |
+| | 10:30–11:30 | Participant survey: Course feedback | [Anonymised survey results](../module-01/resources/lectures/13_Course_Evaluation_Report.pdf) |
 | | 11:30–12:30 | Closing ceremony | |
 
 
@@ -161,8 +161,8 @@ Participants will be invited to provide feedback on the module, including:
 ## Overview of materials
 
 #### [1. Lecture on project and course objectives](../module-01/resources/lectures/1_project_intro.pdf)<br>
-#### [2. Anonimized participant survey results](../module-01/resources/lectures/2_Participant_Baseline_Survey_Report_anonimized.pdf)<br>
-#### [3. Lecture on EO principles, and main applictions in agriculture](../module-01/resources/lectures/3_Introduction_EO_for_agriculture.pdf)<br>
+#### [2. Anonymised participant survey results](../module-01/resources/lectures/2_Participant_Baseline_Survey_Report_anonimized.pdf)<br>
+#### [3. Lecture on EO principles, and main applications in agriculture](../module-01/resources/lectures/3_Introduction_EO_for_agriculture.pdf)<br>
 #### 4. Stakeholder presentations: Mandates, agricultural decisions, data holdings and information gaps<br>
 - [Federal Ministry of Agriculture and Food Security](../module-01/resources/lectures/4_FMAFS_Presentation.pdf)<br>
 - [Federal Ministry of Livestock Development](../module-01/resources/lectures/4_FMLD_Presentation.pdf)<br>
@@ -188,6 +188,7 @@ Participants will be invited to provide feedback on the module, including:
 - [Group 8](../module-01/resources/lectures/15_Group_8.pdf)<br>
 - [Group 9](../module-01/resources/lectures/15_Group_9.pdf)<br>
 #### [11. Results of final course evaluation](../module-01/resources/lectures/13_Course_Evaluation_Report.pdf)<br>
+#### [12. Final assignment instructions](../module-01/resources/lectures/14_InnoAgri_week1_final_assignment.pdf).
 
 
 
