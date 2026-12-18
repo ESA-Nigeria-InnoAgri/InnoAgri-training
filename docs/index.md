@@ -215,3 +215,7 @@ Participants who successfully complete the applicable course requirements will r
 The training programme is designed as more than a one-off series of courses. It is closely linked to the establishment of the EO Training Lab at NASRDA, the co-development of the CSIS, and the wider objective of strengthening Nigeria's capacity to use EO, AI and complementary data sources for climate-smart agricultural monitoring.
 
 By combining open training materials, practical skills development, train-the-trainer activities and direct links to operational project applications, the programme aims to create a foundation for **continued institutional learning, reuse of the training materials and autonomous further development of EO-based agricultural services beyond the lifetime of the project**.
+
+## Presentation template for trainers
+
+Our common project Powerpoint template can be downloaded [HERE](./module-01/resources/InnoAgri_Template_Module-1.pptx).
